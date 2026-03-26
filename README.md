@@ -209,6 +209,13 @@ Zifeng Wang, Shao-Lun Huang, Ercan Engin Kuruoglu, Jimeng Sun, Xi Chen, Yefeng Z
 
 <br>
 
+**TECS-L: Information-Theoretic Optimal Inhibition for Expert Routing in MoE Architectures** [[link](https://github.com/need-singularity/TECS-L)] \
+Min Woo Park\
+*Preprint, 2026*
+> This framework connects divisor functions from number theory to information compression in Mixture-of-Experts architectures, proving an optimal inhibition (information bottleneck) ratio of I ≈ 1/e ≈ 0.368 for expert routing. The golden zone I ∈ [0.213, 0.500] characterizes the optimal trade-off between model capacity and information compression in sparse expert selection.
+
+<br>
+
 
 ## 4. Models
 **Deep Variational Information Bottleneck** [[link](https://openreview.net/forum?id=HyxQzBceg)] \
